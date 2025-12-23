@@ -1,0 +1,23 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "1.0.0",
+    "FriendlyName": "Deadline Job Tools",
+    "Description": "UI tools for Deadline inside Unreal Engine.",
+    "Category": "Pipeline",
+    "CanContainContent": true,
+    "EnabledByDefault": true,
+
+    "Plugins": [
+        {
+            "Name": "PythonScriptPlugin",
+            "Enabled": true
+        }
+    ],
+
+    "Modules": [],
+
+    "Scripts": {
+        "Startup": [ "Scripts/init_unreal.py" ]
+    }
+}
